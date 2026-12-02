@@ -1,0 +1,7 @@
+nivel_roca,agente,victorias_pct_media,dt,dano_causado,dano_recibido
+Fácil,Sin entrenar,19.3,3.5,67.5,95.2
+Fácil,Entrenado (1 500 rondas),100.0,0.0,100.0,18.4
+Normal,Sin entrenar,8.5,3.2,56.9,98.1
+Normal,Entrenado (1 500 rondas),100.0,0.0,100.0,18.5
+Difícil,Sin entrenar,2.6,1.1,45.2,99.6
+Difícil,Entrenado (1 500 rondas),100.0,0.0,100.0,20.7
